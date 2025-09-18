@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    
+    
+    
+    <title>Working With Strings</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+        input[type="text"] {
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 200px;
+        }
+        input[type="button"] {
+            padding: 8px 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="button"]:hover {
+            background-color: #45a049;
+        }
+        #yourname {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+
+
+
+
+</head>
+<body>
+    <h1>Working With Strings</h1>
+    <p>Enter your name, age, and school to generate a personalized message.</p
+    
+    <form>
+        <input type="text" id="Oscar" placeholder="Enter your name"><br>
+        <input type="text" id="Barrientos" placeholder="Enter your age"><br>
+        <input type="text" id="Panganiban" placeholder="Enter your School"><br>
+        <input type="button" value="Generate Message" py-click="collecting_data">
+        
+    </form>
+
+    <div id="yourname"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
